@@ -1,0 +1,19 @@
+{
+  "name": "spotify-pink-rpc",
+  "version": "1.0.0",
+  "description": "Discord Custom RPC that recreates Spotify listening with pink-tinted album covers",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "auth": "node src/auth.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.2.1",
+    "dotenv": "^16.4.7",
+    "sharp": "^0.33.5"
+  }
+}
